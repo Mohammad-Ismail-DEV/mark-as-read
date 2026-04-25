@@ -1,0 +1,7 @@
+node_modules/
+cred.json
+token.json
+.env
+.DS_Store
+*.key
+*.pem
